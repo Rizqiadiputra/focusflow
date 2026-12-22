@@ -1,0 +1,8 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "focusflow",
+  "compatibility_date": "2026-12-01",
+  // Runs before every deploy, so dist/ always exists.
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist" }
+}
